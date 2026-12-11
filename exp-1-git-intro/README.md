@@ -94,3 +94,10 @@ To understand and practise Git commands and learn how to manage project files us
 ## Files in This Experiment
 - `hel.py` – Python practice file.
 - `README.md` – Experiment documentation.
+---
+
+## Student Details
+
+- Name: Mrudula Dasari
+- GitHub Username: mruduladasari03-ui
+- Experiment: 1 – Introduction to Git and GitHub
